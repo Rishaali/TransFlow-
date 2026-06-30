@@ -1,0 +1,6 @@
+Candidate Name,Email Address,Contact No,City,Urls,Key Skills,Education,Experience,Languages,Certifications
+"John   Doe","JOHN@GMAIL.COM","98765 43210","San Francisco","linkedin.com/in/johndoe, github.com/johndoe","python; react; typescript; fastAPI","B.Tech in CS from IIT Bombay (2020)","Software Engineer at Google Inc (2020 - 2022); Senior Developer at Google LLC (2022 - Present)","English (Fluent), Spanish (Basic)","AWS Certified Cloud Practitioner, Certified Scrum Master"
+"Jane Smith","jane.smith@yahoo.co.uk","+1 (415) 555-2671","New York","github.com/janesmith","javascript; java; mysql; nodejs","M.S. in Software Engineering from Stanford University (2018)","Tech Lead at Microsoft Corporation (2018 - 2021); Technical Lead at Stripe Inc. (2021 - Present)","French, German","Oracle Certified Professional"
+"Invalid Row","invalid_email_format","","","","","","","",""
+"Future Grad","future@gmail.com","","Mumbai","","Python","B.S. in Physics from MIT (2045)","","",""
+"Missing Info","","","","","","","","",""
